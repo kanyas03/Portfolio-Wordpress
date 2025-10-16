@@ -38,8 +38,8 @@ You can explore my work and get in touch with me through the site.
 If you’d like to connect or collaborate, feel free to reach out:
 
 - **Email:** kanyas0395@gmail.com  
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/kanya03/) 
-- **GitHub:** [Your GitHub Profile][(https://github.com/kanyas03)]
+- **LinkedIn:** (https://www.linkedin.com/in/kanya03/) 
+- **GitHub:** [(https://github.com/kanyas03)]
 
 ---
 
